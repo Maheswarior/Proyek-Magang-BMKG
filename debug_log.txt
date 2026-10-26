@@ -1,0 +1,12 @@
+frame_index:   0%|          | 0/12 [00:00<?, ?it/s, now=None]frame_index:  17%|#6        | 2/12 [00:00<00:00, 14.30it/s, now=None]frame_index:  33%|###3      | 4/12 [00:00<00:00, 16.30it/s, now=None]frame_index:  67%|######6   | 8/12 [00:00<00:00, 25.87it/s, now=None]                                                                     ['sat_image\\EH_202609090920z.png', 'sat_image\\EH_202609090940z.png', 'sat_image\\EH_202609090950z.png']
+Menggabungkan animasi dengan jeda 2 detik di akhir...
+MoviePy - Building video video_satelit.webm.
+MoviePy - Writing video video_satelit.webm
+
+MoviePy - Done !
+MoviePy - video ready video_satelit.webm
+Folder temporary berhasil dibersihkan.
+Video berhasil dibuat!
+--- Membersihkan 1 file satelit terlama (total 16 > 15) ---
+Dihapus: EH_202609080900z.png
+Pembersihan selesai. Total 1 file dihapus, tersisa 15 file.
