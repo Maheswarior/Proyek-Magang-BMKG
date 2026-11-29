@@ -36,6 +36,7 @@
 */
 
 #define RELAY_PIN 7
+#define LED_PIN 2
 
 // Relay ACTIVE LOW: LOW = Relay ON, HIGH = Relay OFF
 // PENTING: pastikan modul relay kamu memang Active LOW
